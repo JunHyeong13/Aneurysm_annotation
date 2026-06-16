@@ -1,0 +1,6 @@
+{
+  "_comment": "로컬 환경에 맞게 아래 경로를 수정하세요.",
+  "input_dir": "/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/linked_inputs",
+  "seg_dir":   "/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/segmentation_results",
+  "anno_dir":  "./annotation_results"
+}

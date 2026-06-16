@@ -1,0 +1,8 @@
+# UIA Annotation Tool dependencies
+# Python >= 3.10 권장
+
+napari>=0.7.0
+PyQt5>=5.15
+qtpy>=2.4
+nibabel>=5.0
+numpy>=1.24
