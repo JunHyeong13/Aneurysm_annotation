@@ -1,0 +1,190 @@
+case_id,report_vessels,matched_locations
+JBA_0003,R-MCA(M1B),R-MCA
+JBA_0006,R-MCA(M1B),R-MCA
+JBA_0014,R-PcoA,R-PcoA
+JBA_0024,L-paraclinoid (SHA),L-paraclinoid
+JBA_0031,R-PcoA|L-PcoA,R-PcoA|L-PcoA
+JBA_0035,L-AcoA,L-AcoA
+JBA_0036,R-paraclinoid (SHA),R-paraclinoid
+JBA_0053,R-MCA(M1B),R-MCA
+JBA_0054,L-MCA(M1B)|R-MCA(M1B),L-MCA
+JBA_0055,R-paraclinoid (SHA),R-paraclinoid
+JBA_0056,L-AcoA,L-AcoA
+JBA_0061,R-paraclinoid (SHA),R-paraclinoid
+JBA_0063,L-PcoA,L-PcoA
+JBA_0070,L-Sup clin post wall,L-paraclinoid
+JBA_0073,L-paraclinoid (SHA),L-paraclinoid
+JBA_0075,L-paraclinoid,L-paraclinoid
+JBA_0078,R-AcoA,R-AcoA
+JBA_0079,R-paraclinoid (SHA),R-paraclinoid
+JBA_0080,R-SCA,R-SCA
+JBA_0081,L-AChoA,L-AChoA
+JBA_0085,L-Sup clin dorsal wall,L-dorsal
+JBA_0086,R-AcoA,R-AcoA
+JBA_0087,R-MCA(M1B),R-MCA
+JBA_0108,R-MCA(M1B)|L-Cavernous,R-MCA
+JBA_0110,L-PcoA,L-PcoA
+JBA_0112,L-AcoA,AcoA
+JBA_0115,R-paraclinoid (SHA),R-paraclinoid
+JBA_0116,R-PcoA,R-PcoA
+JBA_0120,L-PcoA,L-PcoA
+JBA_0121,L-PcoA|R-PcoA,L-PcoA
+JBA_0124,basilar,basilar
+JBA_0125,R-paraclinoid (SHA)|L-paraclinoid (SHA)|PcoA (invisible),R-paraclinoid|L-paraclinoid
+JBA_0135,R-MCA(M1B),R-MCA
+JBA_0136,L-paraclinoid (SHA),L-paraclinoid
+JBA_0139,L-ACA|R-MCA(M1B),L-ACA
+JBA_0141,R-PcoA,R-PcoA
+JBA_0145,L-pericallosal|L-basilar,L-pericallosal
+JBA_0148,R-MCA,R-MCA
+JBA_0150,L-AcoA,L-AcoA
+JBA_0152,L-MCA(M1B),L-MCA
+JBA_0153,L-PcoA|R-paraclinoid (SHA),L-PcoA
+JBA_0154,L-AcoA,L-AcoA
+JBA_0159,R-Sup clin ophthalmic seg,R-paraclinoid
+JBA_0161,L-MCA(M1B),L-MCA
+JBA_0165,L-Sup clin dorsal wall,L-dorsal
+JBA_0166,R-PcoA|L-PcoA,R-PcoA
+JBA_0168,R-MCA(M1B),R-MCA|L-paraclinoid
+JBA_0173,L-AcoA,L-AcoA
+JBA_0177,R-MCA(M1B),R-MCA
+JBA_0178,L-AcoA,L-AcoA
+JBA_0181,L-MCA(M1B),L-MCA
+JBA_0182,R-MCA(M1B),R-MCA
+JBA_0187,L-pericallosal (azygos A),L-pericallosal
+JBA_0198,R-MCA(M1B)|R-paraclinoid (SHA),R-MCA
+JBA_0200,L-MCA(M1B),L-MCA
+JBA_0202,R-paraclinoid (SHA),R-paraclinoid
+JBA_0204,R-paraclinoid (SHA),R-paraclinoid
+JBA_0207,L-Sup clin post wall (below PcoA),L-paraclinoid
+JBA_0208,L-AcoA,L-AcoA
+JBA_0212,L-AcoA,L-AcoA
+JBA_0216,L-Sup clin dorsal wall,L-dorsal
+JBA_0218,L-AChoA,L-AChoA
+JBA_0220,L-MCA(M1B),L-MCA
+JBA_0223,L-AChoA,L-AChoA
+JBA_0224,R-paraclinoid (SHA),R-paraclinoid
+JBA_0225,R-MCA(M1B),R-MCA
+JBA_0226,L-MCA(M1B),L-mca
+JBA_0227,L-paraclinoid (SHA),L-paraclinoid
+JBA_0228,L-paraclinoid (SHA)|R-paraclinoid (SHA),L-paraclinoid
+JBA_0230,R-AcoA,R-AcoA
+JBA_0231,R-paraclinoid (SHA),R-paraclinoid
+JBA_0232,L-MCA(M1B)|L-PcoA,L-MCA
+JBA_0234,L-AcoA,L-AcoA
+JBA_0235,L-PcoA,L-PcoA
+JBA_0237,R-MCA(M1B),R-MCA
+JBA_0246,R-paraclinoid (SHA)|L-paraclinoid (SHA)|R-MCA(M1B),R-paraclinoid
+JBA_0247,R-Sup clin dorsal wall,R-Dorsal
+JBA_0248,L-cavernous,L-cavernous
+JBA_0251,R-MCA(M1B),R-MCA
+JBA_0252,L-MCA(M1B),L-MCA
+JBA_0253,L-ophthalmic,L-opthalmic
+JBA_0256,L-MCA(M1B),L-MCA
+JBA_0258,R-paraclinoid (SHA),R-paraclinoid
+JBA_0261,R-paraclinoid (SHA)|R-SCA,R-paraclinoid
+JBA_0266,R-PcoA,R-PcoA
+JBA_0269,L-AcoA,L-AcoA
+JBA_0271,R-PcoA,R-PcoA
+JBA_0272,R-MCA(M1B)|R-ICAT|L-MCA(M1B),R-MCA
+JBA_0274,R-Sup clin dorsal wall,R-dorsal
+JBA_0279,R-MCA(M1B),R-MCA
+JBA_0291,L-AcoA,L-AcoA
+JBA_0293,L-paraclinoid (SHA)|R-paraclinoid (SHA),L-paraclinoid
+JBA_0300,R-paraclinoid (SHA),R-paraclinoid
+JBA_0303,L-PcoA,L-PcoA
+JBA_0305,R-MCA(M1B),R-MCA
+JBA_0310,L-MCA(M1B)|R-MCA(M1B),L-MCA
+JBA_0313,L-pericallosal,L-pericallosal
+JBA_0314,L-paraclinoid (SHA),L-paraclinoid
+JBA_0319,L-Sup clin dorsal wall,L-dorsal
+JBA_0322,R-paraclinoid (SHA),R-paraclinoid
+JBA_0326,L-ICAT (A1),L-ICAT
+JBA_0327,L-AcoA|R-MCA(M1B),L-AcoA
+JBA_0332,R-MCA(M1B),R-MCA
+JBA_0336,Top of basilar A,basilar
+JBA_0337,L-AcoA,L-AcoA
+JBA_0338,L-AcoA,L-AcoA
+JBA_0340,R-ICAT (A1),R-ICAT
+JBA_0342,L-PcoA,L-PcoA
+JBA_0344,L-PcoA|L-AcoA,L-PcoA
+JBA_0345,L-AcoA|R-PcoA,L-AcoA
+JBA_0356,L-paraclinoid (SHA)|R-paraclinoid (SHA),L-paraclinoid
+JBA_0357,L-paraclinoid (SHA),L-paraclinoid
+JBA_0363,L-paraclinoid (SHA),L-paraclinoid
+JBA_0368,R-MCA(M1B),R-MCA
+JBA_0375,L-ophthalmic|L-AcoA|L-cavernous,L-opthalmic
+JBA_0384,R-PcoA,R-PcoA
+JBA_0386,R-MCA(M1B),R-mca
+JBA_0388,R-MCA(M1B),R-MCA
+JBA_0389,L-paraclinoid (SHA),L-paraclinoid
+JBA_0390,R-MCA(M1B),R-MCA
+JBA_0391,AcoA,R-AcoA
+JBA_0395,L-PcoA,L-PcoA
+JBA_0396,L-AcoA,L-AcoA
+JBA_0397,R-AcoA,R-AcoA
+JBA_0398,L-Sup clin dorsal wall,L-dorsal
+JBA_0405,R-MCA(M1B)|R-ACA|L-MCA(M1B),R-MCA
+JBA_0407,R-PcoA,R-PcoA
+JBA_0410,R-MCA(M1B),R-MCA
+JBA_0411,L-paraclinoid (SHA),L-paraclinoid
+JBA_0412,L-MCA(M1B),L-MCA
+JBA_0415,L-MCA(M1B),L-MCA
+JBA_0421,R-AcoA,R-AcoA
+JBA_0423,R-PcoA,R-PcoA
+JBA_0424,L-AcoA,L-AcoA
+JBA_0437,L-AChoA,L-AChoA
+JBA_0438,R-ophthalmic,R-opthalmic
+JBA_0446,L-MCA(M1B)|R-MCA(M1B),L-MCA
+JBA_0451,R-MCA(M1B),R-mca
+JBA_0454,R-PcoA,R-PcoA
+JBA_0461,R-AChoA,R-AChoA
+JBA_0463,L-MCA(M1B),L-MCA|L-PcoA
+JBA_0471,R-paraclinoid (SHA)|L-paraclinoid (SHA),R-paraclinoid
+JBA_0472,R-MCA(M1B),R-MCA
+JBA_0477,R-AcoA|R-Sup clin dorsal wall,R-AcoA
+JBA_0485,R-MCA(M1B),R-MCA|basilar
+JBA_0494,L-ophthalmic|L-paraclinoid (SHA),L-opthalmic
+JBA_0495,L-paraclinoid (SHA),L-paraclinoid
+JBA_0498,L-ACA,L-ACA
+JBA_0506,R-PICA,R-PICA
+JBA_0508,R-MCA(M1B)|Basilar,R-MCA|basilar
+JBA_0511,L-AcoA,L-AcoA
+JBA_0515,L-paraclinoid (SHA),L-paraclinoid
+JBA_0524,L-AcoA,L-AcoA
+JBA_0530,R-PcoA|R-paraclinoid (SHA)|L-AChoA,R-PcoA
+JBA_0535,R-MCA(M1B),R-MCA
+JBA_0543,R-PcoA,R-PcoA
+JBA_0549,L-MCA(M1B),L-MCA
+JBA_0558,R-AcoA,R-AcoA
+JBA_0560,L-AcoA,L-AcoA
+JBA_0561,L-PcoA|R-MCA(M1B),L-PcoA
+JBA_0563,L-Sup clin lat wall (ILT)|L-paraclinoid (SHA),L-dorsal
+JBA_0566,L-ACA,L-ACA
+JBA_0567,L-AChoA,L-AChoA
+JBA_0571,L-PcoA,L-PcoA
+JBA_0575,L-MCA(M1B),L-MCA
+JBA_0577,L-paraclinoid (SHA),L-paraclinoid
+JBA_0579,L-paraclinoid (SHA),L-paraclinoid
+JBA_0585,R-ACA,R-ACA
+JBA_0591,R-MCA(M1B),R-MCA
+JBA_0599,L-paraclinoid (SHA),L-paraclinoid
+JBA_0620,L-MCA(M1B)|L-paraclinoid (SHA),L-MCA|L-cavernous
+JBA_0621,R-Sup clin dorsal wall,R-Dorsal
+JBA_0626,L-pericallosal,L-pericallosal
+JBA_0627,R-MCA(M1B)|R-paraclinoid (SHA),R-MCA
+JBA_0630,L-AcoA|R-Sup clin dorsal wall,L-AcoA
+JBA_0634,L-paraclinoid (SHA)|R-MCA(M1B),L-paraclinoid
+JBA_0635,L-paraclinoid (SHA),L-paraclinoid
+JBA_0640,R-PcoA,R-PcoA
+JBA_0642,L-PcoA,L-PcoA
+JBA_0647,L-MCA(M1B),L-MCA
+JBA_0648,L-paraclinoid (SHA)|R-paraclinoid (SHA),L-paraclinoid
+JBA_0649,L-paraclinoid (SHA),L-paraclinoid
+JBA_0652,L-paraclinoid (SHA),L-paraclinoid
+JBA_0654,L-Sup clin dorsal wall,L-Dorsal
+JBA_0659,L-pericallosal,L-pericallosal
+JBA_0665,R-MCA(M1B),R-MCA
+JBA_0666,R-MCA(M1B),R-MCA
+JBA_0668,L-SCA,L-SCA
+JBA_0671,R-paraclinoid (SHA),R-paraclinoid

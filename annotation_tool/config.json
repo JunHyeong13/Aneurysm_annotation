@@ -1,0 +1,6 @@
+{
+  "_comment": "Local sample setup for the UIA annotation tool",
+  "input_dir": "./sample_inputs",
+  "seg_dir": "./sample_segmentation_results",
+  "anno_dir": "./annotation_results"
+}

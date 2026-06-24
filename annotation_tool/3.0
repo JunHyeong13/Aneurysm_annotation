@@ -1,0 +1,6 @@
+Collecting pydicom
+  Downloading pydicom-3.0.2-py3-none-any.whl.metadata (9.4 kB)
+Downloading pydicom-3.0.2-py3-none-any.whl (2.4 MB)
+   ---------------------------------------- 2.4/2.4 MB 16.9 MB/s  0:00:00
+Installing collected packages: pydicom
+Successfully installed pydicom-3.0.2

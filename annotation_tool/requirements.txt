@@ -6,3 +6,4 @@ PyQt5>=5.15
 qtpy>=2.4
 nibabel>=5.0
 numpy>=1.24
+pydicom>=3.0

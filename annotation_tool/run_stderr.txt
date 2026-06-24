@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "C:\Users\JLK01\Downloads\uia_annotation_tool\annotation_tool\main.py", line 235, in <module>
+    main()
+  File "C:\Users\JLK01\Downloads\uia_annotation_tool\annotation_tool\main.py", line 230, in main
+    AnnotationApp()
+  File "C:\Users\JLK01\Downloads\uia_annotation_tool\annotation_tool\main.py", line 59, in __init__
+    self._load_case(start_case)
+  File "C:\Users\JLK01\Downloads\uia_annotation_tool\annotation_tool\main.py", line 91, in _load_case
+    gt_layer = self.viewer.add_labels(
+               ^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: add_labels() got an unexpected keyword argument 'color'
+ERROR conda.cli.main_run:execute(142): `conda run python main.py` failed. (See above for error)
