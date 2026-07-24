@@ -16,8 +16,8 @@ set -e
 SERVER="${1:?'[오류] 서버 주소를 인자로 지정하세요.'}"
 USER="${2:-$(whoami)}"
 
-REMOTE_INPUT_DIR="/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/linked_inputs"
-REMOTE_SEG_DIR="/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/segmentation_results"
+REMOTE_INPUT_DIR="INPUT 값으로 넣을 경로를 설정해주세요."
+REMOTE_SEG_DIR="SEGMENTATION 값을 저장할 경로를 설정해주세요."
 
 LOCAL_INPUT_DIR="./data/linked_inputs"
 LOCAL_SEG_DIR="./data/segmentation_results"
