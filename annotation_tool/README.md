@@ -25,8 +25,8 @@ napari 기반 뇌혈관 UIA(Unruptured Intracranial Aneurysm) Ground Truth 레�
 
 서버에서 로컬로 복사하는 예시 (scp):
 ```bash
-scp -r user@server:/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/linked_inputs ./
-scp -r user@server:/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/segmentation_results ./
+scp -r user@server:{본인의 INPUT 으로 넣을 데이터 경로} ./
+scp -r user@server:{본인의 SEGMENTATION 결과를 넣을 데이터 경로} ./
 ```
 
 ---
