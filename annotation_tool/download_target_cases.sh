@@ -18,8 +18,8 @@ set -e
 SERVER="${1:?'[오류] 서버 주소를 첫 번째 인자로 지정하세요. 예: ./download_target_cases.sh 192.168.1.100 jhcho'}"
 USER="${2:-$(whoami)}"
 
-REMOTE_INPUT_DIR="/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/linked_inputs"
-REMOTE_SEG_DIR="/data000/jhcho_JLK_UIA/test_outputs/no_gt_296_pssh_inference/segmentation_results"
+REMOTE_INPUT_DIR="INPUT 경로를 넣어주세요."
+REMOTE_SEG_DIR="SEGMENTATION 한 경로를 넣어주세요."
 
 LOCAL_INPUT_DIR="./data/linked_inputs"
 LOCAL_SEG_DIR="./data/segmentation_results"
